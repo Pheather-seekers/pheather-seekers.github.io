@@ -65,3 +65,17 @@ Updated to 2026-11-03
 ![](https://github.com/Pheather-seekers/photos/blob/main/Fun-9.webp?raw=true)
 
 黑白花色的飞镖一枚
+
+## 麻雀2号&3号
+
+![](https://github.com/Pheather-seekers/photos/blob/main/Fun-10.webp?raw=true)
+
+惊恐的表情不能说是一模一样，只能说是完全相同
+
+## 白腹军舰鸟
+
+![](https://github.com/Pheather-seekers/photos/blob/main/Fun-11.webp?raw=true)
+
+再怎么庞大的身躯都无法掩盖它作为一个孩子清澈的愚蠢
+
+
