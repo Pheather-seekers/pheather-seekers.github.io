@@ -6,7 +6,7 @@ permalink: /resources/weirdbirds/
 
 # Weird Bird Photos!
 
-Updated to 2026-11-03
+Updated to 2026-12-03
 
 ## All from club leader of 2026
 
